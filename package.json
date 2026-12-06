@@ -1,0 +1,9 @@
+{
+  "name": "@elnemer/edge-ts-url-utm-canonicalizer",
+  "version": "1.0.0",
+  "description": "Edge URL query normalizer stripping ad-tracking parameters for higher CDN cache hit rates.",
+  "type": "module",
+  "main": "index.mjs",
+  "scripts": { "test": "node --test" },
+  "license": "MIT"
+}
